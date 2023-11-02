@@ -1,1 +1,1 @@
-Welcome to the SJTU-JI SSTIA wiki!
+Welcome to the UM-SJTU JI SSTIA wiki!
